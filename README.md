@@ -67,14 +67,6 @@ AI-powered communication and workflow automation platform.
 
 ---
 
-## 📈 GitHub Stats
-
-![Hocine's GitHub stats](https://github-readme-stats.vercel.app/api?username=hocinekhe&show_icons=true&theme=tokyonight)
-
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=hocinekhe&layout=compact&theme=tokyonight)
-
----
-
 ## 📫 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hocine%20Kheddadji-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hocine-kheddadji/)
