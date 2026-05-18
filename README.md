@@ -1,6 +1,6 @@
 # Hi there 👋 I'm Hocine Kheddadji
 
-## 🚀 Full Stack Developer | Creator of Flowcom.ai
+## 🚀 Full Stack Developer | Founder of Flowcom.ai
 
 Passionate Full Stack Developer with strong experience building scalable enterprise applications, APIs, and modern web platforms.
 
