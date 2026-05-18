@@ -77,9 +77,11 @@ AI-powered communication and workflow automation platform.
 
 ## 📫 Connect With Me
 
-- LinkedIn: https://www.linkedin.com/in/hocine-kheddadji/
-- Website: https://flowcom.ai/
-- Email: khedadjihoucine@gmail.com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hocine%20Kheddadji-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/hocine-kheddadji/)
+
+[![Website](https://img.shields.io/badge/Website-Flowcom.ai-black?style=for-the-badge&logo=google-chrome)](https://flowcom.ai/)
+
+📧 khedadjihoucine@gmail.com
 
 ---
 
